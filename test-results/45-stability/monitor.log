@@ -1,0 +1,2524 @@
+Linux epruu6ve.vm 6.19.14-yiu-xanmod-universal-xanmod1 #1 SMP PREEMPT_DYNAMIC Sun May 31 12:31:44 CST 2026 x86_64 x86_64 x86_64 GNU/Linux
+net.ipv4.tcp_congestion_control = yiu_xanmod
+net.core.default_qdisc = fq
+net.ipv4.tcp_available_congestion_control = reno bbr yiu_xanmod
+2026-05-31T15:28:26+08:00
+Total: 159
+TCP:   9 (estab 5, closed 0, orphaned 0, timewait 0)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  6         5         1        
+TCP	  9         6         3        
+INET	  19        12        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+        866276    5457      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        389416    2811      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:31+08:00
+Total: 150
+TCP:   7 (estab 3, closed 0, orphaned 0, timewait 0)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         4         3        
+INET	  15        8         7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       2269932    5652      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        402529    2984      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:36+08:00
+Total: 150
+TCP:   13 (estab 3, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         4         3        
+INET	  15        8         7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       3681698    5938      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        421638    3248      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:41+08:00
+Total: 154
+TCP:   19 (estab 5, closed 10, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       5088109    6122      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        436574    3419      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:46+08:00
+Total: 155
+TCP:   19 (estab 5, closed 10, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       6493796    6329      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        452007    3607      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:51+08:00
+Total: 155
+TCP:   20 (estab 5, closed 11, orphaned 0, timewait 11)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       7896191    6510      0      51       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        464880    3778      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:28:56+08:00
+Total: 154
+TCP:   19 (estab 4, closed 11, orphaned 0, timewait 11)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         5         3        
+INET	  16        9         7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+       9299014    6695      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        477465    3945      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:01+08:00
+Total: 151
+TCP:   18 (estab 1, closed 13, orphaned 0, timewait 13)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      10703981    6915      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        492552    4149      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:07+08:00
+Total: 152
+TCP:   18 (estab 2, closed 12, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      10711240    6959      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        496731    4189      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:12+08:00
+Total: 151
+TCP:   17 (estab 1, closed 12, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      12111474    7151      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        508187    4351      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:17+08:00
+Total: 154
+TCP:   18 (estab 2, closed 12, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      13514404    7323      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        522213    4513      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:22+08:00
+Total: 151
+TCP:   18 (estab 1, closed 13, orphaned 0, timewait 13)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      14917002    7505      0      52       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        534958    4682      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:27+08:00
+Total: 151
+TCP:   18 (estab 1, closed 13, orphaned 0, timewait 13)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      16319220    7680      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        547681    4850      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:32+08:00
+Total: 154
+TCP:   20 (estab 2, closed 14, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      17725790    7894      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        563815    5043      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:37+08:00
+Total: 151
+TCP:   13 (estab 1, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      19128187    8073      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        576122    5205      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:42+08:00
+Total: 151
+TCP:   9 (estab 1, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      20529483    8236      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        587588    5354      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:47+08:00
+Total: 148
+TCP:   9 (estab 1, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      21854222    8389      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        601118    5491      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:52+08:00
+Total: 147
+TCP:   8 (estab 0, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  4         2         2        
+INET	  12        6         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      21933861    8433      0      53       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        604174    5525      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:29:57+08:00
+Total: 147
+TCP:   9 (estab 0, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  4         2         2        
+INET	  12        6         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      23338622    8640      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        617263    5700      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:02+08:00
+Total: 151
+TCP:   9 (estab 1, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      24745461    8838      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        633938    5879      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:07+08:00
+Total: 151
+TCP:   9 (estab 1, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      26145648    8985      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        644303    6012      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:12+08:00
+Total: 151
+TCP:   9 (estab 1, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      27548036    9164      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        656612    6175      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:17+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      28948386    9311      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        667031    6309      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:22+08:00
+Total: 152
+TCP:   11 (estab 2, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      30350123    9479      0      54       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        679006    6462      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:27+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      31753407    9671      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        691759    6631      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:32+08:00
+Total: 156
+TCP:   11 (estab 3, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         5         2        
+INET	  15        9         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      31763278    9730      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        698413    6681      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:37+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      33170327    9886      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        708753    6825      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:42+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      34573822   10078      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        721910    7000      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:47+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      35975677   10248      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        733543    7153      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:52+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      37377782   10419      0      55       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        745441    7303      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:30:57+08:00
+Total: 151
+TCP:   10 (estab 1, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      38779508   10587      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        757192    7457      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:02+08:00
+Total: 151
+TCP:   11 (estab 1, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      40181848   10764      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        769963    7627      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:07+08:00
+Total: 151
+TCP:   12 (estab 1, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  5         3         2        
+INET	  13        7         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      41584417   10926      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        783411    7780      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:12+08:00
+Total: 152
+TCP:   13 (estab 2, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      42107334   11037      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        791230    7876      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:17+08:00
+Total: 153
+TCP:   14 (estab 3, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         5         2        
+INET	  15        9         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      42991606   11165      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        800051    7992      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:22+08:00
+Total: 154
+TCP:   13 (estab 2, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      44394408   11353      0      56       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        816787    8171      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:27+08:00
+Total: 154
+TCP:   13 (estab 2, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      45795685   11514      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        829468    8322      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:32+08:00
+Total: 155
+TCP:   15 (estab 3, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         5         2        
+INET	  15        9         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      47198537   11699      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        842988    8493      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:37+08:00
+Total: 154
+TCP:   14 (estab 2, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      48602158   11869      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        856897    8652      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:42+08:00
+Total: 154
+TCP:   14 (estab 2, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      50007006   12085      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        871770    8853      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:47+08:00
+Total: 155
+TCP:   16 (estab 3, closed 9, orphaned 0, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         4         3        
+INET	  15        8         7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      51409342   12257      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        888123    9015      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:52+08:00
+Total: 157
+TCP:   18 (estab 5, closed 9, orphaned 0, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      52812052   12435      0      57       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        902142    9184      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:31:57+08:00
+Total: 158
+TCP:   18 (estab 6, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        7         3        
+INET	  18        11        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      52818621   12476      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        905695    9218      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:02+08:00
+Total: 157
+TCP:   17 (estab 5, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      54218919   12666      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        917263    9377      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:07+08:00
+Total: 154
+TCP:   16 (estab 2, closed 10, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      55620287   12831      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        929026    9531      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:12+08:00
+Total: 154
+TCP:   15 (estab 2, closed 9, orphaned 0, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      57022621   13006      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        941017    9689      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:17+08:00
+Total: 154
+TCP:   15 (estab 2, closed 9, orphaned 0, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      58426682   13212      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        955150    9877      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:22+08:00
+Total: 154
+TCP:   14 (estab 2, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  6         4         2        
+INET	  14        8         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      59828396   13383      0      58       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        967293   10037      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:27+08:00
+Total: 158
+TCP:   16 (estab 4, closed 8, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      61232252   13563      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        980977   10201      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:32+08:00
+Total: 161
+TCP:   16 (estab 5, closed 7, orphaned 0, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      62638029   13743      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+        998996   10378      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:37+08:00
+Total: 162
+TCP:   16 (estab 6, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        8         2        
+INET	  18        12        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      62648343   13804      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1008003   10435      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:42+08:00
+Total: 161
+TCP:   15 (estab 5, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      64046468   13969      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1018515   10581      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:47+08:00
+Total: 162
+TCP:   14 (estab 5, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      65447392   14124      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1030643   10730      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:52+08:00
+Total: 161
+TCP:   15 (estab 5, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      66850421   14314      0      59       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1043922   10905      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:32:57+08:00
+Total: 164
+TCP:   16 (estab 6, closed 6, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        8         2        
+INET	  18        12        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      68263531   14508      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1056711   11073      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:02+08:00
+Total: 161
+TCP:   14 (estab 5, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      69667022   14683      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1070814   11237      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:07+08:00
+Total: 161
+TCP:   13 (estab 5, closed 4, orphaned 0, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      71074260   14937      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1088929   11487      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:12+08:00
+Total: 161
+TCP:   14 (estab 5, closed 5, orphaned 0, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      72475154   15093      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1100444   11631      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:17+08:00
+Total: 160
+TCP:   14 (estab 5, closed 4, orphaned 1, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        8         2        
+INET	  18        12        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      72962692   15182      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1107089   11708      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:22+08:00
+Total: 159
+TCP:   13 (estab 4, closed 4, orphaned 1, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      73880905   15306      0      60       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1115245   11820      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:27+08:00
+Total: 159
+TCP:   14 (estab 4, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      75282088   15466      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1126907   11972      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:32+08:00
+Total: 159
+TCP:   14 (estab 4, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      76684883   15653      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1140360   12151      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:37+08:00
+Total: 162
+TCP:   15 (estab 5, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        8         2        
+INET	  18        12        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      78088561   15828      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1154418   12313      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:43+08:00
+Total: 159
+TCP:   14 (estab 4, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      79490680   16002      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1166449   12471      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:48+08:00
+Total: 159
+TCP:   15 (estab 4, closed 6, orphaned 1, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      80894961   16208      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1180018   12652      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:53+08:00
+Total: 159
+TCP:   14 (estab 4, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      82298225   16399      0      61       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1192519   12814      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:33:58+08:00
+Total: 160
+TCP:   14 (estab 5, closed 4, orphaned 1, timewait 4)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        8         2        
+INET	  18        12        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      82305962   16448      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1196776   12855      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:03+08:00
+Total: 156
+TCP:   14 (estab 3, closed 5, orphaned 2, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         7         2        
+INET	  17        11        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      83704029   16612      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1210214   12998      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:08+08:00
+Total: 155
+TCP:   13 (estab 3, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      85111251   16862      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1223171   13171      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:13+08:00
+Total: 155
+TCP:   14 (estab 3, closed 6, orphaned 1, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      86512738   17024      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1235106   13327      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:18+08:00
+Total: 155
+TCP:   13 (estab 3, closed 5, orphaned 1, timewait 5)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      87915873   17215      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1248165   13501      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:23+08:00
+Total: 157
+TCP:   16 (estab 4, closed 6, orphaned 2, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  10        7         3        
+INET	  18        11        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      89322346   17413      0      62       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1267417   13679      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:28+08:00
+Total: 153
+TCP:   15 (estab 2, closed 7, orphaned 2, timewait 7)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      90724418   17580      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1281499   13843      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:33+08:00
+Total: 152
+TCP:   15 (estab 1, closed 8, orphaned 2, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  7         5         2        
+INET	  15        9         6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      92124755   17727      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1292710   13989      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:38+08:00
+Total: 154
+TCP:   16 (estab 2, closed 8, orphaned 2, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         6         2        
+INET	  16        10        6        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      92647269   17816      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1300781   14071      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:43+08:00
+Total: 158
+TCP:   18 (estab 3, closed 9, orphaned 2, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  9         6         3        
+INET	  17        10        7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      93533873   17943      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1310682   14182      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:48+08:00
+Total: 154
+TCP:   17 (estab 2, closed 9, orphaned 2, timewait 9)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  8         5         3        
+INET	  16        9         7        
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      94935216   18108      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1322503   14337      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:53+08:00
+Total: 179
+TCP:   47 (estab 25, closed 14, orphaned 4, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  33        12        21       
+INET	  41        16        25       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      96462135   18622      0      63       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1552051   14865      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:34:58+08:00
+Total: 179
+TCP:   48 (estab 27, closed 15, orphaned 2, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  33        15        18       
+INET	  41        19        22       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      97964424   19006      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1652825   15234      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:03+08:00
+Total: 187
+TCP:   52 (estab 32, closed 14, orphaned 2, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  38        19        19       
+INET	  46        23        23       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+      99578624   19517      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1954214   15716      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:08+08:00
+Total: 191
+TCP:   58 (estab 40, closed 13, orphaned 1, timewait 13)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  45        21        24       
+INET	  53        25        28       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     101204692   20002      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       2326938   16282      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:13+08:00
+Total: 191
+TCP:   60 (estab 40, closed 15, orphaned 1, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  45        22        23       
+INET	  53        26        27       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     102772324   20485      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       2644946   16780      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:18+08:00
+Total: 193
+TCP:   63 (estab 43, closed 16, orphaned 0, timewait 16)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  47        23        24       
+INET	  55        27        28       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     104026344   20732      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       2698724   17035      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:23+08:00
+Total: 199
+TCP:   69 (estab 48, closed 16, orphaned 1, timewait 16)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  53        22        31       
+INET	  61        26        35       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     104248931   20947      0      64       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       2789950   17261      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:28+08:00
+Total: 210
+TCP:   79 (estab 60, closed 15, orphaned 0, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  64        31        33       
+INET	  72        35        37       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     106130373   21529      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       3082160   17879      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:33+08:00
+Total: 202
+TCP:   77 (estab 51, closed 21, orphaned 1, timewait 21)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  56        26        30       
+INET	  64        30        34       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     109129401   22160      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       3776351   18583      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:38+08:00
+Total: 205
+TCP:   81 (estab 55, closed 22, orphaned 0, timewait 22)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  59        29        30       
+INET	  67        33        34       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     110939584   22556      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4231520   19026      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:43+08:00
+Total: 206
+TCP:   84 (estab 52, closed 26, orphaned 2, timewait 26)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  58        27        31       
+INET	  66        31        35       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     112387380   22903      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4504239   19404      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:48+08:00
+Total: 203
+TCP:   82 (estab 53, closed 25, orphaned 0, timewait 25)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  57        27        30       
+INET	  65        31        34       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     113823957   23271      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4638896   19766      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:53+08:00
+Total: 207
+TCP:   80 (estab 54, closed 21, orphaned 1, timewait 21)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  59        29        30       
+INET	  67        33        34       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     115267487   23588      0      65       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4747610   20088      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:35:58+08:00
+Total: 207
+TCP:   79 (estab 55, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  59        30        29       
+INET	  67        34        33       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     116695573   23880      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4830193   20387      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:03+08:00
+Total: 206
+TCP:   80 (estab 56, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  60        29        31       
+INET	  68        33        35       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     116841629   23996      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       4887873   20512      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:08+08:00
+Total: 211
+TCP:   91 (estab 57, closed 26, orphaned 4, timewait 26)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  65        30        35       
+INET	  73        34        39       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     118365391   24476      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5087743   20995      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:13+08:00
+Total: 205
+TCP:   85 (estab 53, closed 26, orphaned 2, timewait 26)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  59        27        32       
+INET	  67        31        36       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     119891161   24931      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5308294   21432      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:18+08:00
+Total: 209
+TCP:   85 (estab 59, closed 22, orphaned 0, timewait 22)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  63        31        32       
+INET	  71        35        36       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     121394146   25353      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5477505   21865      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:23+08:00
+Total: 210
+TCP:   86 (estab 59, closed 22, orphaned 0, timewait 22)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  64        31        33       
+INET	  72        35        37       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     122855711   25688      0      66       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5575095   22208      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:28+08:00
+Total: 214
+TCP:   89 (estab 64, closed 21, orphaned 0, timewait 21)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  68        33        35       
+INET	  76        37        39       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     124336435   26051      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5676695   22576      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:33+08:00
+Total: 210
+TCP:   81 (estab 60, closed 17, orphaned 0, timewait 17)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  64        30        34       
+INET	  72        34        38       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     125822380   26406      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5803381   22947      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:38+08:00
+Total: 218
+TCP:   91 (estab 68, closed 19, orphaned 0, timewait 19)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  72        35        37       
+INET	  80        39        41       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     127326133   26807      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       5952125   23385      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:43+08:00
+Total: 210
+TCP:   79 (estab 59, closed 15, orphaned 1, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  4         3         1        
+TCP	  64        32        32       
+INET	  72        36        36       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     127466259   27099      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6122184   23679      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:48+08:00
+Total: 217
+TCP:   85 (estab 65, closed 15, orphaned 1, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  70        33        37       
+INET	  79        37        42       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     128888456   27394      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6199104   23965      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:53+08:00
+Total: 217
+TCP:   83 (estab 65, closed 14, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  6         3         3        
+TCP	  69        32        37       
+INET	  79        36        43       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     130537899   28024      0      67       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6515737   24596      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:36:58+08:00
+Total: 215
+TCP:   82 (estab 63, closed 15, orphaned 0, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  6         3         3        
+TCP	  67        31        36       
+INET	  77        35        42       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     132072772   28504      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6675643   25085      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:03+08:00
+Total: 221
+TCP:   88 (estab 68, closed 15, orphaned 1, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  6         3         3        
+TCP	  73        32        41       
+INET	  83        36        47       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     133545576   28934      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6799494   25515      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:08+08:00
+Total: 221
+TCP:   83 (estab 68, closed 11, orphaned 0, timewait 11)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  7         3         4        
+TCP	  72        33        39       
+INET	  83        37        46       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     134988691   29302      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       6864500   25870      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:13+08:00
+Total: 223
+TCP:   83 (estab 68, closed 11, orphaned 0, timewait 11)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  9         3         6        
+TCP	  72        30        42       
+INET	  85        34        51       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     136566454   29814      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       7088512   26375      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:18+08:00
+Total: 234
+TCP:   96 (estab 79, closed 13, orphaned 0, timewait 13)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  9         3         6        
+TCP	  83        35        48       
+INET	  96        39        57       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     138201465   30421      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       7389737   26979      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:23+08:00
+Total: 236
+TCP:   102 (estab 82, closed 15, orphaned 1, timewait 15)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  7         3         4        
+TCP	  87        41        46       
+INET	  98        45        53       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     138711731   31131      0      68       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       7900664   27529      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:28+08:00
+Total: 234
+TCP:   101 (estab 81, closed 16, orphaned 0, timewait 16)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  7         3         4        
+TCP	  85        40        45       
+INET	  96        44        52       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     140297700   31593      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       8093881   27949      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:33+08:00
+Total: 233
+TCP:   100 (estab 79, closed 16, orphaned 1, timewait 16)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  7         3         4        
+TCP	  84        40        44       
+INET	  95        44        51       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     143044799   33240      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       9427856   29164      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:38+08:00
+Total: 224
+TCP:   91 (estab 70, closed 16, orphaned 1, timewait 16)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  7         3         4        
+TCP	  75        34        41       
+INET	  86        38        48       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     144722527   33849      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       9745476   29730      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:43+08:00
+Total: 216
+TCP:   88 (estab 64, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  6         3         3        
+TCP	  68        32        36       
+INET	  78        36        42       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     146247512   34310      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       9913473   30162      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:48+08:00
+Total: 215
+TCP:   88 (estab 63, closed 20, orphaned 1, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  68        34        34       
+INET	  77        38        39       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     147719064   34719      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       9994839   30553      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:53+08:00
+Total: 207
+TCP:   80 (estab 56, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  60        29        31       
+INET	  69        33        36       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     149136925   35006      0      69       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10028240   30826      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:37:58+08:00
+Total: 210
+TCP:   83 (estab 59, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  63        30        33       
+INET	  72        34        38       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     150599078   35340      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10119843   31154      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:38:03+08:00
+Total: 211
+TCP:   84 (estab 60, closed 20, orphaned 0, timewait 20)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  64        32        32       
+INET	  73        36        37       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     151463747   35607      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10170569   31416      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:38:08+08:00
+Total: 215
+TCP:   87 (estab 64, closed 19, orphaned 0, timewait 19)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  68        34        34       
+INET	  77        38        39       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     152061858   35815      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10206517   31610      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:38:13+08:00
+Total: 209
+TCP:   81 (estab 58, closed 19, orphaned 0, timewait 19)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  62        30        32       
+INET	  71        34        37       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     153605761   36228      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10366548   32001      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:38:18+08:00
+Total: 216
+TCP:   88 (estab 64, closed 19, orphaned 1, timewait 19)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  69        32        37       
+INET	  78        36        42       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     155050721   36619      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10454974   32383      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
+2026-05-31T15:38:24+08:00
+Total: 212
+TCP:   83 (estab 61, closed 18, orphaned 0, timewait 18)
+
+Transport Total     IP        IPv6
+RAW	  4         1         3        
+UDP	  5         3         2        
+TCP	  65        32        33       
+INET	  74        36        38       
+FRAG	  0         0         0        
+
+3: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP mode DEFAULT group default qlen 1000
+    link/ether 52:54:8f:99:f5:86 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     156529770   37048      0      70       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      10556890   32803      0       0       0       0 
+    altname enp0s7
+    altname ens7
+yiu_xanmod
+fq
